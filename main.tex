@@ -1,0 +1,84 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[left=0.5in, right=0.5in, top=0.5in, bottom=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\usepackage{url}
+
+\definecolor{azul}{RGB}{0,51,153} % Azul
+
+\titleformat{\section}{\large\bfseries\color{azul}}{}{0em}{}[\titlerule] % Formato de sección
+\titleformat{\subsection}[runin]{\bfseries\color{azul}}{}{0em}{} % Formato de subsección
+
+\begin{document}
+
+\pagestyle{empty} % Sin numeración de página y sin encabezados o pies de página.
+
+%\section*{\faIcon{address-card} Contact Information}
+\begin{center}
+    \textbf{\Huge Luis Francisco Matlalcuatzi Gonzalez} \\
+    \vspace{2mm}
+    \faIcon{briefcase} \textbf{Desarrollador de Software} \\
+\end{center}
+
+\vspace{4mm}
+\begin{center}
+    \faIcon{phone} \href{https://wa.me/2461072714}{(246) 107-2714} \hspace{2cm}
+    \faIcon{envelope} \href{mailto:luis.matlalcuatzi@gmail.com}{luis.matlalcuatzi@gmail.com} \hspace{2cm}
+    \faIcon{linkedin} \href{https://www.linkedin.com/in/luis-francisco-matlalcuatzi-gonzalez/} {Linkedin}\cite{ref1} \hspace{2cm}
+    \faIcon{github} \href{https://github.com/t4dokiary} {Github}\cite{ref2} \hspace{2cm}
+\end{center}
+
+% perfil profecional descripción
+\input{src/archive/presentacion/presentacion}
+
+\input{src/archive/experiencia/main}
+
+\input{src/archive/educacion/main}
+
+\section*{\faIcon{cogs} Habilidades}
+\begin{center}
+    \begin{itemize}[label=\faIcon{check}, itemsep=-3pt]
+      \item Trabajo de equipo en proyectos de computación, tecnología y electricidad.
+      \item Programación en Python, Java, C, C++, y Angular v16.
+      \item Diseño y análisis en proyectos de computación y tecnología.
+      \item Conocimientos en sistemas operativos Windows y Linux (Ubuntu y Archi Linux).
+      \item Desarrollo de Instalaciones electricas residenciales.
+      \item Mantenimiento de instalaciones electricas de media y baja tension.
+      \item Mantenimiento en sistemas de Iluminacion y de Energia renovable.
+    \end{itemize}
+\end{center}
+
+\section*{\faIcon{certificate} Certifications}
+\begin{itemize}[label=\faIcon{certificate}]
+    \item Python Summer Coding Camp \cite{ref3}
+    \item Google Cloud Training \cite{ref4}
+    \item CodigoFacilito \cite{ref5}
+\end{itemize}
+
+\section*{\faIcon{language} Idiomas}
+\begin{itemize}[label=\faIcon{globe}]
+    \item Español - Nativo.
+    \item Inglés  - Básico.
+\end{itemize}
+
+% Bibliografía
+\begin{thebibliography}{9}
+\bibitem{ref1} 
+Linkedin: \url{https://www.linkedin.com/in/luis-francisco-matlalcuatzi-gonzalez/}
+\bibitem{ref2} 
+Github: \url{https://github.com/t4dokiary}
+\bibitem{ref3} 
+Python Summer Coding Camp: Certificado
+\bibitem{ref4} 
+Google Cloud Training: \url{https://www.cloudskillsboost.google/public_profiles/5ddc6e3d-8b14-48e3-8436-8bad19c9bd74}
+\bibitem{ref5} 
+CodigoFacilito: \url{https://codigofacilito.com/usuarios/t4dokiary}
+\end{thebibliography}
+
+\end{document}
+% --- IGNORE ---
